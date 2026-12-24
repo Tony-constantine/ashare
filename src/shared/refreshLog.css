@@ -1,0 +1,23 @@
+.refresh-log { display: inline-flex; flex-shrink: 0; }
+.refresh-log-trigger { width: 24px; height: 26px; padding: 0; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--blue); cursor: pointer; font-size: 16px; }
+.balance-row > .refresh-log { margin-left:auto; }
+.balance-row .refresh-log-trigger { width:22px; height:20px; font-size:14px; }
+.app-card:has(.refresh-log-panel) { position: relative; }
+.refresh-log-panel { position: absolute; inset: 45px 8px 8px; z-index: 50; display: flex; flex-direction: column; gap: 7px; padding: 10px; border: 1px solid #d8e3f2; border-radius: 12px; background: #fff; box-shadow: 0 6px 18px #284e7b24; color: #27313f; text-align: left; font-size: 11px; font-variant-numeric: tabular-nums; }
+.refresh-log-panel header { display: flex; align-items: center; gap: 8px; }
+.refresh-log-panel header strong { flex: 1; font-size: 13px; }
+.refresh-log-panel button { padding: 3px 7px; border: 1px solid #d8e3f2; border-radius: 5px; background: #f5f9ff; color: #2f6fe0; cursor: pointer; }
+.refresh-log-actions { display: flex; gap: 6px; }
+.refresh-log-note { margin: 0; color: #6b7686; font-size: 10px; }
+.refresh-log-entries { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; list-style: none; padding: 0; margin: 0; }
+.refresh-log-entries li { padding: 7px 0; border-top: 1px solid #eef1f7; overflow-wrap: anywhere; }
+.refresh-log-entries li > div { display: flex; justify-content: space-between; gap: 6px; }
+.refresh-log-entries p { margin: 3px 0; line-height: 1.4; }
+.refresh-log-entries b { color: #2f6fe0; }
+.refresh-log-entries [data-result="error"] b { color: #d32f2f; }
+.refresh-log-entries [data-result="cached"] b { color: #a96500; }
+.refresh-log-entries small { color: #6b7686; }
+.refresh-log-entries dl { margin: 3px 0 0; color: #6b7686; font-size: 10px; }
+.refresh-log-entries dl > div { display: grid; grid-template-columns: 86px 1fr; gap: 4px; }
+.refresh-log-entries dd { margin: 0; }
+.refresh-log button:focus-visible, .refresh-log-panel button:focus-visible, .refresh-log-entries:focus-visible { outline: 2px solid #2f6fe0; outline-offset: 2px; }

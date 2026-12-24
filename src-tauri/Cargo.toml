@@ -1,0 +1,32 @@
+[package]
+name = "ashare-codex"
+version = "0.1.0"
+description = "Extensible desktop indicator for Codex quota and A-share watchlist"
+authors = ["Ashare Codex contributors"]
+edition = "2021"
+
+[lib]
+# The `_lib` suffix avoids a name conflict between the lib and the bin on Windows.
+name = "ashare_codex_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-global-shortcut = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+ureq = { version = "2", default-features = false, features = ["tls", "gzip", "json"] }
+encoding_rs = "0.8"
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_Graphics_Dwm", "Win32_UI_Input_KeyboardAndMouse"] }

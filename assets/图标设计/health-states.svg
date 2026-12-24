@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330">
+  <defs>
+    <linearGradient id="hBlue" x1="80" y1="60" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5aa9ff"/><stop offset="1" stop-color="#2f6fe0"/>
+    </linearGradient>
+    <linearGradient id="hAmber" x1="400" y1="50" x2="480" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd166"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="hRed" x1="660" y1="50" x2="740" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff8a80"/><stop offset="1" stop-color="#d32f2f"/>
+    </linearGradient>
+  </defs>
+
+  <text x="20" y="34" font-family="Microsoft YaHei UI, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#27313f">推荐：状态分色 + 渐变（替换原土金，保留蓝=健康/红=危险语义）</text>
+
+  <!-- healthy 67% -->
+  <circle cx="140" cy="140" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="140" cy="140" r="80" fill="none" stroke="url(#hBlue)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="336.78 502.65" transform="rotate(-90 140 140)"/>
+  <text x="140" y="148" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">67%</text>
+  <text x="140" y="176" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">健康</text>
+  <text x="140" y="268" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">健康 healthy</text>
+  <text x="140" y="296" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">蓝渐变</text>
+
+  <!-- warning 25% -->
+  <circle cx="400" cy="140" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="400" cy="140" r="80" fill="none" stroke="url(#hAmber)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="125.66 502.65" transform="rotate(-90 400 140)"/>
+  <text x="400" y="148" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">25%</text>
+  <text x="400" y="176" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">警告</text>
+  <text x="400" y="268" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">警告 warning</text>
+  <text x="400" y="296" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">琥珀金渐变（替代土金）</text>
+
+  <!-- critical 10% -->
+  <circle cx="660" cy="140" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="660" cy="140" r="80" fill="none" stroke="url(#hRed)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="50.27 502.65" transform="rotate(-90 660 140)"/>
+  <text x="660" y="148" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">10%</text>
+  <text x="660" y="176" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">严重</text>
+  <text x="660" y="268" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">严重 critical</text>
+  <text x="660" y="296" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">红渐变</text>
+</svg>

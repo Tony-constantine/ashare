@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ringGrad" x1="130" y1="120" x2="320" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5b94e0"/>
+      <stop offset="1" stop-color="#2f66b8"/>
+    </linearGradient>
+  </defs>
+  <!-- 放大镜环：右侧 C 形开口，缺口约 80 度，居中于正右方 -->
+  <circle cx="216" cy="214" r="116" fill="none" stroke="url(#ringGrad)"
+          stroke-width="40" stroke-linecap="round"
+          stroke-dasharray="566.9 162" transform="rotate(40 216 214)"/>
+  <!-- 手柄 -->
+  <path d="M300 298 L384 382" stroke="url(#ringGrad)" stroke-width="36" stroke-linecap="round"/>
+  <!-- 环内上升趋势折线 -->
+  <polyline points="164,274 198,232 238,248 278,166" fill="none"
+            stroke="#29b6f6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 数据节点 -->
+  <circle cx="164" cy="274" r="9" fill="#29b6f6"/>
+  <circle cx="278" cy="166" r="11" fill="#29b6f6"/>
+  <!-- 金色数据点 -->
+  <circle cx="350" cy="118" r="22" fill="#f5b82e"/>
+</svg>

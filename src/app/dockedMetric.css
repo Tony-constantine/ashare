@@ -1,0 +1,107 @@
+/* A 40px content circle fits the enclosing 52px docked orb and its 5px padding. */
+.dock-mini-quota,
+.dock-mini-stock,
+.dock-mini-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.dock-mini-week { font-size: 8px; font-weight: 550; line-height: 9px; white-space: nowrap; }
+.dock-mini-stock { flex-direction: column; gap: 1px; }
+.dock-mini-stock-name { max-width: 37px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); font-size: 9px; font-weight: 550; line-height: 10px; }
+.dock-mini-stock-values { display: flex; flex-direction: column; align-items: center; max-width: 40px; white-space: nowrap; }
+.dock-mini-stock-values strong { max-width: 40px; overflow: hidden; text-overflow: ellipsis; font-size: 12px; font-weight: 700; line-height: 14px; }
+.dock-mini-stock-values > span { font-size: 9px; line-height: 10px; }
+.dock-mini-up { color: var(--stock-color, var(--up)); }
+.dock-mini-down { color: var(--stock-color, var(--down)); }
+.dock-mini-flat { color: var(--stock-color, var(--ink-soft)); }
+.dock-mini-empty { flex-direction: column; gap: 1px; color: var(--ink-soft); font-size: 9px; line-height: 12px; white-space: nowrap; }
+
+/* The shared ring keeps the same 40px content area within the 52px orb. */
+.dock-mini-quota .quota-ring-value { font-size:14px; line-height:15px; letter-spacing:-.4px; }
+.dock-mini-quota .quota-ring-value small { font-size:8px; }
+.dock-mini-quota .quota-ring-center { gap:2px; }
+.dock-mini-stock-values { transition:color 350ms ease; }
+.dock-mini-stock { animation:dock-stock-enter 350ms ease-out; }
+@keyframes dock-stock-enter { from { opacity:0; } to { opacity:1; } }
+@media(prefers-reduced-motion:reduce) {
+ .dock-mini-stock-values,.dock-mini-stock { transition:none!important; animation:none!important; }
+}
+
+/* Only the collapsed mini receives the quiet badges; all parent geometry stays fixed. */
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-week {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  max-width: 31px;
+  padding: 0 1px;
+  border-radius: 999px;
+  background: rgba(47, 111, 224, .10);
+  color: #2f6fe0;
+  font-size: 7.25px;
+  letter-spacing: -.15px;
+}
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-week::before {
+  content: "";
+  flex: 0 0 2px;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-week-copy {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-change-pill {
+  display: block;
+  max-width: 40px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(107, 118, 134, .10);
+  color: #6b7686;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-up .dock-mini-change-pill {
+  background: rgba(212, 67, 59, .10);
+  color: #d4433b;
+}
+.density-mini:not(.is-expanded).interaction-zone .dock-mini-down .dock-mini-change-pill {
+  background: rgba(28, 154, 102, .12);
+  color: #1c9a66;
+}
+
+/* Codex-only ring paint expands around the unchanged 40px content slot.
+   Text metrics, row positions and stock geometry intentionally stay as before. */
+.interaction-zone[data-module="codex"].density-mini:not(.is-expanded) .dock-mini-quota {
+  overflow:visible;
+}
+.interaction-zone[data-module="codex"].density-mini:not(.is-expanded) .app-orb.is-dock-chip {
+  border-color:transparent;
+}
+.interaction-zone[data-module="codex"].density-mini:not(.is-expanded) .dock-feedback[data-phase="docked"] .dock-outline {
+  border-color:transparent;
+  box-shadow:none;
+}
+.interaction-zone[data-module="codex"].density-mini:not(.is-expanded) .quota-ring-orb .ring-tip-core {
+  opacity:1;
+}
+.interaction-zone[data-module="codex"].density-mini:not(.is-expanded) .quota-ring-orb .ring-tip-halo {
+  opacity:.55;
+}

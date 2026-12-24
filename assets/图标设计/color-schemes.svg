@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380">
+  <defs>
+    <linearGradient id="gradA" x1="125" y1="70" x2="205" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5aa9ff"/><stop offset="1" stop-color="#2f6fe0"/>
+    </linearGradient>
+    <linearGradient id="gradB" x1="375" y1="70" x2="455" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2fd6ee"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="gradC" x1="625" y1="70" x2="705" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd166"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="gradD" x1="875" y1="70" x2="955" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38e4c0"/><stop offset="0.55" stop-color="#2f9df0"/><stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <text x="20" y="34" font-family="Microsoft YaHei UI, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#27313f">Codex 额度环形渐变方案（统一 25% 警告态对比）</text>
+
+  <!-- 方案 A -->
+  <circle cx="125" cy="150" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="125" cy="150" r="80" fill="none" stroke="url(#gradA)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="125.66 502.65" transform="rotate(-90 125 150)"/>
+  <text x="125" y="158" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">25%</text>
+  <text x="125" y="186" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">后重置</text>
+  <text x="125" y="278" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">A 海洋蓝</text>
+  <text x="125" y="306" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">#5aa9ff → #2f6fe0</text>
+
+  <!-- 方案 B -->
+  <circle cx="375" cy="150" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="375" cy="150" r="80" fill="none" stroke="url(#gradB)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="125.66 502.65" transform="rotate(-90 375 150)"/>
+  <text x="375" y="158" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">25%</text>
+  <text x="375" y="186" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">后重置</text>
+  <text x="375" y="278" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">B 青蓝</text>
+  <text x="375" y="306" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">#2fd6ee → #3b82f6</text>
+
+  <!-- 方案 C -->
+  <circle cx="625" cy="150" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="625" cy="150" r="80" fill="none" stroke="url(#gradC)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="125.66 502.65" transform="rotate(-90 625 150)"/>
+  <text x="625" y="158" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">25%</text>
+  <text x="625" y="186" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">后重置</text>
+  <text x="625" y="278" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">C 琥珀金</text>
+  <text x="625" y="306" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">#ffd166 → #f97316</text>
+
+  <!-- 方案 D -->
+  <circle cx="875" cy="150" r="80" fill="none" stroke="#eef1f7" stroke-width="18"/>
+  <circle cx="875" cy="150" r="80" fill="none" stroke="url(#gradD)" stroke-width="18" stroke-linecap="round"
+          stroke-dasharray="125.66 502.65" transform="rotate(-90 875 150)"/>
+  <text x="875" y="158" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#27313f">25%</text>
+  <text x="875" y="186" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="13" fill="#6b7686">后重置</text>
+  <text x="875" y="278" text-anchor="middle" font-family="Microsoft YaHei UI, sans-serif" font-size="19" font-weight="700" fill="#27313f">D 极光</text>
+  <text x="875" y="306" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#6b7686">#38e4c0 → #6366f1</text>
+</svg>

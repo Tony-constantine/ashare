@@ -1,0 +1,25 @@
+{
+  "Date": "2026-12-22",
+  "Promoted": "app\\股票拖动验证版\\ashare-codex.exe",
+  "Target": "app\\ashare-codex.exe",
+  "SHA256": "74290DD5883A1614658FCBD76EDE64E40127F9527EF6741C118F966C8A29948C",
+  "Removed": [
+    "旧正式版",
+    "旧安装包",
+    "ashare-codex.old.exe",
+    "历史回滚（5 个 EXE）",
+    "node_modules",
+    "dist",
+    "src-tauri/target",
+    "src-tauri/gen/schemas"
+  ],
+  "RemovedBytes": 2113650020,
+  "Moved": {
+    "codex-motion-demo": "文档\\设计资料\\界面与动效",
+    "icon-design": "assets\\图标设计",
+    "Codex_悬浮窗吸附与信息胶囊优化提示词.md": "文档\\设计资料\\悬浮窗吸附与信息胶囊优化提示词.md",
+    "src.zip": "文档\\源码归档\\src.zip",
+    "output\\股票排序验证": "文档\\验证记录\\2026-12-22-股票排序"
+  },
+  "ArchiveSHA256": "5FBD63C144EEDBC378BB8525BFD5D1BCEB12CF2668D903B867D246B1A7199F0E"
+}
